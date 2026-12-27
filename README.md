@@ -43,7 +43,7 @@ The objective of this project is to transform raw sales data into meaningful bus
 
 ## 🖼️ Dashboard Preview
 
-![Motorola Mobile Sales Dashboard](Dashboard_Screenshot.png)
+![Mobile Sales Dashboard](Dashboard.png)
 
 ## 📚 Key Learnings
 
