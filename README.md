@@ -27,10 +27,8 @@ The objective of this project is to transform raw sales data into meaningful bus
 
 | KPI | Description |
 |---|---|
-| Total Sales | Total revenue generated from mobile sales. |
-| Average Price | Average selling price of mobile phones. |
-| Quantity Sold | Total number of mobile units sold. |
-| Transactions | Total number of sales transactions. |
+| Quantity Sold by year| Total number of mobile units sold. |
+
 
 ## 📈 Dashboard Features
 
